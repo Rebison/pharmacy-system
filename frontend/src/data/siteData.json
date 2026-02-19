@@ -1,0 +1,144 @@
+{
+  "hero": {
+    "title": "Medicines Delivered in 10 Minutes",
+    "subtitle": "Get medicines, health essentials & more delivered to your doorstep from the nearest pharmacy",
+    "discount": "FLAT 20% OFF on first order",
+    "minOrder": 99,
+    "freeDeliveryAbove": 499
+  },
+  "offers": [
+    {
+      "id": 1,
+      "title": "First Order Offer",
+      "description": "Get 20% off on your first medicine order",
+      "code": "FIRST20",
+      "discount": "20%",
+      "minOrder": 299,
+      "validTill": "2026-03-31",
+      "image": "💊"
+    },
+    {
+      "id": 2,
+      "title": "Free Delivery",
+      "description": "Free delivery on orders above ₹499",
+      "code": "FREEDEL",
+      "discount": "Free Delivery",
+      "minOrder": 499,
+      "validTill": "2026-12-31",
+      "image": "🚚"
+    },
+    {
+      "id": 3,
+      "title": "Health Essentials",
+      "description": "Flat 15% off on health devices",
+      "code": "HEALTH15",
+      "discount": "15%",
+      "minOrder": 599,
+      "validTill": "2026-02-28",
+      "image": "🩺"
+    },
+    {
+      "id": 4,
+      "title": "Weekend Special",
+      "description": "Extra 10% cashback on weekends",
+      "code": "WEEKEND10",
+      "discount": "10% Cashback",
+      "minOrder": 399,
+      "validTill": "2026-12-31",
+      "image": "🎉"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Medicines",
+      "icon": "💊",
+      "slug": "medicines",
+      "color": "emerald"
+    },
+    {
+      "id": 2,
+      "name": "Vitamins",
+      "icon": "💪",
+      "slug": "vitamins",
+      "color": "orange"
+    },
+    {
+      "id": 3,
+      "name": "Baby Care",
+      "icon": "👶",
+      "slug": "baby-care",
+      "color": "pink"
+    },
+    {
+      "id": 4,
+      "name": "Personal Care",
+      "icon": "🧴",
+      "slug": "personal-care",
+      "color": "purple"
+    },
+    {
+      "id": 5,
+      "name": "Health Devices",
+      "icon": "🩺",
+      "slug": "health-devices",
+      "color": "blue"
+    },
+    {
+      "id": 6,
+      "name": "Ayurveda",
+      "icon": "🌿",
+      "slug": "ayurveda",
+      "color": "green"
+    },
+    {
+      "id": 7,
+      "name": "Fitness",
+      "icon": "🏃",
+      "slug": "fitness",
+      "color": "red"
+    },
+    {
+      "id": 8,
+      "name": "Diabetes Care",
+      "icon": "🩸",
+      "slug": "diabetes-care",
+      "color": "teal"
+    }
+  ],
+  "quickLinks": [
+    { "name": "Medicines", "href": "/medicines", "icon": "💊" },
+    { "name": "Healthcare", "href": "/healthcare", "icon": "🏥" },
+    { "name": "Vitamins", "href": "/vitamins", "icon": "💪" },
+    { "name": "Offers", "href": "/offers", "icon": "🏷️" }
+  ],
+  "features": [
+    {
+      "title": "10 Minute Delivery",
+      "description": "Get medicines delivered in just 10 minutes",
+      "icon": "⚡"
+    },
+    {
+      "title": "Genuine Products",
+      "description": "100% authentic medicines from licensed pharmacies",
+      "icon": "✅"
+    },
+    {
+      "title": "Easy Returns",
+      "description": "Hassle-free returns within 7 days",
+      "icon": "↩️"
+    },
+    {
+      "title": "24/7 Support",
+      "description": "Round the clock customer support",
+      "icon": "📞"
+    }
+  ],
+  "site": {
+    "name": "Bharath Pharmacy",
+    "tagline": "Your Health Partner",
+    "deliveryTime": "10 mins",
+    "supportPhone": "+91 1800-XXX-XXXX",
+    "supportEmail": "support@bharathpharmacy.com"
+  }
+}
